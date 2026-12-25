@@ -78,6 +78,7 @@ ros2 run mini_car_control lane_follower
 - **The lane wasn't detected:** the region of interest started too low in the image, below where the lane lines appeared. Moving it higher solved it.
 
 ### Real car
+![Real car](media/real_car.jpg)
 - **Motors worked, then randomly stopped:** the motor driver's header pins were soldered the wrong way round, so only the short ends sat in the breadboard and barely made contact. Resoldering a new board with the long pins down fixed it.
 - **One wheel struggled on the floor:** motors held only by zip ties twist under the car's weight, so the wheel tilts and rubs. A rigid screw mount helped fix.
 
